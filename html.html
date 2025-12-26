@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* 顶部区域 */
+        .header {
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+            text-align: center;
+            min-height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .photo-container {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .header h1 {
+            color: #444;
+            margin-top: 15px;
+            font-size: 2.2rem;
+        }
+        
+        .header p {
+            color: #666;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-top: 5px;
+        }
+        
+        /* 中间区域 */
+        .main-content {
+            background-color: white;
+            padding: 60px 20px;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .content-wrapper {
+            max-width: 800px;
+            width: 100%;
+        }
+        
+        .section-title {
+            color: #333;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .intro-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 25px;
+        }
+        
+        .info-list {
+            list-style-type: none;
+            margin-top: 30px;
+        }
+        
+        .info-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .info-list .icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: #f5f5f5;
+            border-radius: 50%;
+            margin-right: 15px;
+            color: #666;
+        }
+        
+        /* 底部区域 */
+        .footer {
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 200px;
+        }
+        
+        .contact-item .icon {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .contact-item .label {
+            font-size: 1rem;
+            color: #777;
+            margin-bottom: 8px;
+        }
+        
+        .contact-item .value {
+            font-size: 1.2rem;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        .copyright {
+            margin-top: 40px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .photo-container {
+                width: 180px;
+                height: 180px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .contact-item {
+                min-width: auto;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header {
+                padding: 30px 15px;
+            }
+            
+            .photo-container {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .main-content {
+                padding: 40px 15px;
+            }
+        }
+    </style>
+    <!-- 引入图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部区域：个人照片 -->
+    <header class="header">
+        <div class="photo-container">
+            <!-- 这里请替换为您的个人照片，目前使用占位图 -->
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="个人照片">
+        </div>
+        <h1>张明</h1>
+        <p>网页设计师 & 前端开发者</p>
+    </header>
+    
+    <!-- 中间区域：个人介绍 -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <h2 class="section-title">个人介绍</h2>
+            
+            <p class="intro-text">
+                您好！我是张明，一名充满激情的前端开发者和网页设计师，拥有5年以上的行业经验。我热爱将创意转化为现实，专注于创建直观、美观且功能强大的用户体验。
+            </p>
+            
+            <p class="intro-text">
+                我毕业于北京大学计算机科学专业，专攻人机交互方向。在职业生涯中，我曾与多家知名科技公司合作，参与过数十个Web项目和移动应用的设计与开发工作。
+            </p>
+            
+            <p class="intro-text">
+                我精通HTML5、CSS3、JavaScript及React、Vue等现代前端框架，同时也具备UI/UX设计能力，能够独立完成从概念到产品的整个开发流程。我相信优秀的设计不仅需要美观，更需要解决实际问题。
+            </p>
+            
+            <h3 class="section-title" style="margin-top: 40px;">专业技能</h3>
+            
+            <ul class="info-list">
+                <li>
+                    <span class="icon"><i class="fas fa-code"></i></span>
+                    <span><strong>前端开发</strong>：HTML5, CSS3, JavaScript, React, Vue.js, TypeScript</span>
+                </li>
+                <li>
+                    <span class="icon"><i class="fas fa-paint-brush"></i></span>
+                    <span><strong>UI/UX 设计</strong>：Figma, Adobe XD, 用户研究, 交互设计</span>
+                </li>
+                <li>
+                    <span class="icon"><i class="fas fa-mobile-alt"></i></span>
+                    <span><strong>响应式设计</strong>：跨平台兼容性，移动优先设计理念</span>
+                </li>
+                <li>
+                    <span class="icon"><i class="fas fa-tools"></i></span>
+                    <span><strong>开发工具</strong>：Git, Webpack, npm, VS Code, 敏捷开发</span>
+                </li>
+            </ul>
+        </div>
+    </main>
+    
+    <!-- 底部区域：联系方式 -->
+    <footer class="footer">
+        <h2 class="section-title" style="border: none; text-align: center;">联系我</h2>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="label">联系电话</div>
+                <div class="value">15858251852</div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="label">电子邮箱</div>
+                <div class="value">405148325@qq.com</div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; 2023 个人介绍网页 | 设计制作：张明
+        </div>
+    </footer>
+    
+    <script>
+        // 简单交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            // 为联系信息添加点击效果
+            const contactItems = document.querySelectorAll('.contact-item');
+            contactItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.98)';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 150);
+                });
+            });
+            
+            // 照片悬停效果
+            const photo = document.querySelector('.photo-container');
+            photo.addEventListener('mouseenter', function() {
+                this.style.transform = 'rotate(5deg)';
+            });
+            
+            photo.addEventListener('mouseleave', function() {
+                this.style.transform = 'rotate(0deg)';
+            });
+            
+            // 平滑过渡效果
+            photo.style.transition = 'transform 0.3s ease';
+            contactItems.forEach(item => {
+                item.style.transition = 'transform 0.15s ease';
+            });
+        });
+    </script>
+</body>
+</html>
